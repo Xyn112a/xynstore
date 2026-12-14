@@ -1,125 +1,58 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>XynStore</title>
-
-    <style>
-        * {
-            box-sizing: border-box;
-        }
-
-        body {
-            margin: 0;
-            font-family: Arial, sans-serif;
-            background: #09090f;
-            color: white;
-        }
-
-        header {
-            padding: 25px;
-            text-align: center;
-            background: #11111b;
-            border-bottom: 2px solid #9333ea;
-        }
-
-        h1 {
-            color: #a855f7;
-            font-size: 36px;
-            margin: 0;
-        }
-
-        .hero {
-            text-align: center;
-            padding: 70px 20px;
-            background: radial-gradient(
-                ellipse at top, #291044, #09090f
-            );
-        }
-
-        .hero h2 {
-            font-size: 32px;
-        }
-
-        p {
-            color: #b5b5c5;
-            line-height: 1.6;
-        }
-
-        .card {
-            background: #15151f;
-            border: 1px solid #39244f;
-            border-radius: 15px;
-            padding: 25px;
-            margin: 20px auto;
-            max-width: 700px;
-            width: 90%;
-        }
-
-        .button {
-            display: inline-block;
-            background: #9333ea;
-            color: white;
-            padding: 14px 28px;
-            border-radius: 8px;
-            text-decoration: none;
-            font-weight: bold;
-        }
-
-        footer {
-            text-align: center;
-            padding: 30px;
-            color: #888;
-            font-size: 14px;
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="XynStore: informações sobre o Xyn Hub CS2, suporte, reembolsos e termos de uso.">
+  <title>XynStore</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: Arial, sans-serif; background: #09090f; color: white; }
+    header { padding: 25px; text-align: center; background: #11111b; border-bottom: 2px solid #9333ea; }
+    h1 { color: #a855f7; font-size: 36px; margin: 0; }
+    .hero { text-align: center; padding: 70px 20px; background: radial-gradient(ellipse at top, #291044, #09090f); }
+    .hero h2 { font-size: 32px; }
+    p, li { color: #b5b5c5; line-height: 1.6; }
+    .card { background: #15151f; border: 1px solid #39244f; border-radius: 15px; padding: 25px; margin: 20px auto; max-width: 700px; width: 90%; }
+    .button { display: inline-block; background: #9333ea; color: white; padding: 14px 28px; border-radius: 8px; text-decoration: none; font-weight: bold; }
+    a { color: #c89aff; }
+    a:hover { color: #e2c9ff; }
+    footer { text-align: center; padding: 30px; color: #888; font-size: 14px; }
+  </style>
 </head>
-
 <body>
-
-    <header>
-        <h1>XynStore</h1>
-    </header>
-
+  <header><h1>XynStore</h1></header>
+  <main>
     <section class="hero">
-        <h2>Bem-vindo à XynStore</h2>
-        <p>Conheça nossa loja e nossos produtos.</p>
-        <a class="button" href="#produtos">
-            Ver produtos
-        </a>
+      <h2>Bem-vindo à XynStore</h2>
+      <p>Conheça o Xyn Hub CS2 e as condições de acesso.</p>
+      <a class="button" href="#produtos">Ver produtos</a>
     </section>
-
     <section class="card" id="produtos">
-        <h2>Nossos produtos</h2>
-        <p>Insira aqui a descrição real dos produtos,
-        preços e condições de entrega.</p>
+      <h2>Nossos produtos</h2>
+      <p>O Xyn Hub CS2 é um cheat externo para CS2, em fase beta, feito para Windows x64. Os planos previstos são de 1, 7 e 30 dias, com liberação manual da licença após a confirmação do pagamento. Esta página é informativa: as vendas online ainda não estão abertas aqui.</p>
     </section>
-
-    <section class="card">
-        <h2>Sobre nós</h2>
-        <p>Insira aqui as informações da XynStore.</p>
+    <section class="card" id="sobre">
+      <h2>Sobre nós</h2>
+      <p>A XynStore apresenta e oferece suporte ao Xyn Hub CS2. Durante o beta, recursos e compatibilidade podem mudar. Os detalhes da versão disponível serão informados antes de cada compra.</p>
     </section>
-
-    <section class="card">
-        <h2>Contato e suporte</h2>
-        <p>E-mail: INSIRA SEU E-MAIL</p>
+    <section class="card" id="suporte">
+      <h2>Contato e suporte</h2>
+      <p>Escreva para <a href="mailto:xynstore15@gmail.com">xynstore15@gmail.com</a> para tirar dúvidas, solicitar ajuda com a licença ou pedir cancelamento e reembolso. Informe o e-mail usado na compra, o plano e o número do pedido, se houver. Não envie senhas nem dados completos do cartão.</p>
     </section>
-
-    <section class="card">
-        <h2>Política de reembolso</h2>
-        <p>Insira sua política de reembolso conforme
-        a legislação aplicável.</p>
+    <section class="card" id="reembolso">
+      <h2>Política de reembolso</h2>
+      <p>Em compras feitas à distância, você pode solicitar o direito de arrependimento em até 7 dias, contados da contratação ou do recebimento do acesso, conforme o art. 49 do Código de Defesa do Consumidor. Para solicitar, envie um e-mail para <a href="mailto:xynstore15@gmail.com?subject=Reembolso%20XynStore">xynstore15@gmail.com</a> com os dados do pedido.</p>
+      <p>Se a licença não for entregue, entre em contato pelo mesmo canal para receber a entrega ou o reembolso. Outros problemas com o produto serão analisados conforme a legislação aplicável. O reembolso será feito pelo meio de pagamento utilizado, seguindo o processamento da instituição financeira.</p>
     </section>
-
-    <section class="card">
-        <h2>Termos de uso</h2>
-        <p>Insira aqui os termos reais da sua loja.</p>
+    <section class="card" id="termos">
+      <h2>Termos de uso</h2>
+      <p><strong>Produto e acesso.</strong> Cada compra concede uma licença individual e não transferível pelo período escolhido, contado a partir da ativação comunicada ao comprador. Compartilhar, revender ou distribuir a licença ou o programa não está incluído na compra.</p>
+      <p><strong>Entrega.</strong> A licença é enviada manualmente após a confirmação do pagamento. Antes de finalizar uma compra, serão apresentados o preço total, o prazo de entrega, os recursos da versão e as condições do plano. Não há renovação automática nos planos de 1, 7 ou 30 dias.</p>
+      <p><strong>Versão beta.</strong> Atualizações do CS2 ou do Windows podem exigir ajustes no software e afetar temporariamente a compatibilidade. Não há promessa de funcionamento contínuo, de ausência de detecção ou de resultados específicos no jogo. O comprador deve observar as regras das plataformas que utiliza.</p>
+      <p><strong>Suporte e direitos.</strong> Dúvidas, falhas de acesso e pedidos de cancelamento ou reembolso podem ser enviados para <a href="mailto:xynstore15@gmail.com">xynstore15@gmail.com</a>. Estes termos não afastam os direitos garantidos pela legislação de defesa do consumidor.</p>
     </section>
-
-    <footer>
-        © 2026 XynStore — Todos os direitos reservados.
-    </footer>
-
+  </main>
+  <footer>© 2026 XynStore — Todos os direitos reservados.</footer>
 </body>
 </html>
