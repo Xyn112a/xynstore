@@ -1,1 +1,126 @@
 index.html
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>XynStore</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #09090f;
+            color: white;
+        }
+
+        header {
+            padding: 25px;
+            text-align: center;
+            background: #11111b;
+            border-bottom: 2px solid #9333ea;
+        }
+
+        h1 {
+            color: #a855f7;
+            font-size: 36px;
+            margin: 0;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 70px 20px;
+            background: radial-gradient(
+                ellipse at top, #291044, #09090f
+            );
+        }
+
+        .hero h2 {
+            font-size: 32px;
+        }
+
+        p {
+            color: #b5b5c5;
+            line-height: 1.6;
+        }
+
+        .card {
+            background: #15151f;
+            border: 1px solid #39244f;
+            border-radius: 15px;
+            padding: 25px;
+            margin: 20px auto;
+            max-width: 700px;
+            width: 90%;
+        }
+
+        .button {
+            display: inline-block;
+            background: #9333ea;
+            color: white;
+            padding: 14px 28px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            color: #888;
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>XynStore</h1>
+    </header>
+
+    <section class="hero">
+        <h2>Bem-vindo à XynStore</h2>
+        <p>Conheça nossa loja e nossos produtos.</p>
+        <a class="button" href="#produtos">
+            Ver produtos
+        </a>
+    </section>
+
+    <section class="card" id="produtos">
+        <h2>Nossos produtos</h2>
+        <p>Insira aqui a descrição real dos produtos,
+        preços e condições de entrega.</p>
+    </section>
+
+    <section class="card">
+        <h2>Sobre nós</h2>
+        <p>Insira aqui as informações da XynStore.</p>
+    </section>
+
+    <section class="card">
+        <h2>Contato e suporte</h2>
+        <p>E-mail: INSIRA SEU E-MAIL</p>
+    </section>
+
+    <section class="card">
+        <h2>Política de reembolso</h2>
+        <p>Insira sua política de reembolso conforme
+        a legislação aplicável.</p>
+    </section>
+
+    <section class="card">
+        <h2>Termos de uso</h2>
+        <p>Insira aqui os termos reais da sua loja.</p>
+    </section>
+
+    <footer>
+        © 2026 XynStore — Todos os direitos reservados.
+    </footer>
+
+</body>
+</html>
